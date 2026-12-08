@@ -2207,90 +2207,874 @@ ty
 </ab>
 
 <pb facs="#f033" />
-<ab>
-<lb />--TEI Transcription for Seq.34
-</ab>
+                <ab><!--Transcribed by Chad Younker -->
+                        
+                        <lb/><placeName>Peru</placeName>.
+                        <lb/> <seg style= "decorlnit">T</seg>he Spaniards diuide the South part of <placeName ref="#america" rend="italic">America</placeName> into fiue regions, namely, <placeName ref="the golden Casilia" rend="italic"  >The golden Castilia</placeName>,
+                        <lb/><placeName ref="Popaian" rend="italic">Popaian</placeName>, <placeName ref="Chili" rend="italic">Chili</placeName>, and <placeName ref="Brasil" rend="italic">Brasil</placeName>. <placeName ref="Perú" rend="italic">Perú</placeName> in times of part before the Spaniards comming thither
+                        <lb/>was much larger, vnder the gouernment of the Ingas, that at this prefent, as <persName ref="Giraua" rend="italic">Giraua</persName> and o- 
+                        <lb/>thers write. Now they confine it with <placeName ref="Quito" rend="italic">Quito</placeName> on the North , and with <placeName ref="Puerto de Plata" rend="italic">Puerto de Plata</placeName> on the
+                        <lb/>South. It was thus named from a riuer &amp; hauen name <placeName ref="Perú" rend="italic">Perú</placeName>. At this prefent they diuide
+                        <lb/>it, according to the situation thereof, into three parts ; into <placeName ref="Sierras" rend="italic">Sierras</placeName>, <placeName ref="Andes" rend="italic">Andes</placeName>, and <placeName ref="Plaines" rend="italic">Plaines</placeName>.
+                        <lb/>The plaine countrey they call that which lieth next the sea ; <placeName ref="Sierras" rend="italic">Sierras</placeName> are the mountaines ;
+                        <lb/>and <placeName ref="Andes" rend="italic">Andes</placeName> a region beyond the mountaines toward the East.
+                        <lb/>The head-city of this countrey of <placeName ref="Perú" rend="italic">Perú</placeName> is <placeName ref="Lima" rend="italic">Lima</placeName>, otherwise called <placeName ref="La ciadad de les Reges" rend="italic">La ciadad de les Reges</placeName>, whree the Kings seat, and
+                        <lb/>the Chancerie of the whole Kingdome remaines. Also it is the sea of an Archbishop, who vnder his iurisdiction
+                        <lb/>hath these bishopricks following ; <placeName ref="Quito" rend="italic">Quito</placeName>, <placeName ref="Cusco" rend="italic">Cusco</placeName>, <placeName ref="Guamango" rend="italic">Guamanga</placeName>, <placeName ref="Arequipa" rend="italic">Arequipa</placeName>, <placeName ref="Paz" rend="italic">Paz</placeName>, <placeName ref="Plata" rend="italic">Plata</placeName>, <placeName ref="Trugillo" rend="italic">Trugillo</placeName>, <placeName ref="Guanuca" rend="italic">Guanuca</placeName>, <placeName ref="Chacapoia" rend="italic">Chacapoia</placeName>, <placeName ref="Puerto" rend="italic">Puerto</placeName>
+                        <lb/><placeName ref="viejo" rend="italic">viejo</placeName>, <placeName ref="Guajaquil" rend="italic">Guajaquil</placeName>, <placeName ref="Popajan" rend="italic">Popajan</placeName>, <placeName ref="Charchi" rend="italic">Charchi</placeName>, <placeName ref="S. Michael" rend="italic">S. Michael</placeName>, and <placeName ref="S. Francis" rend="italic">S. Francis</placeName>.
+                        <lb/>That this is the richest of golde of all the counrtreys in the world, besides many other, these few arguments do
+                        <lb/>euidently demonstrate. <persName ref="Francis Xeres" rend="italic">Francis Xeres</persName> writeth, that in <placeName ref="Cusco" rend="italic">Cusco</placeName> there were houses, whole pauement, walles &amp; roofes
+                        <lb/>were couered quite ouer with plates of golde. <persName ref="Giraua" rend="italic">Giraua</persName> reports, that the inhabitants of the prouince <placeName ref="Ancerna" rend="italic">Ancerna</placeName> go to
+                        <lb/>warres all armed in gold from head to foot: their habergions,their brest-plates, their leg &amp; thigh harnesse,con-
+                        <lb/>sist wholly of gold. The fame authour affirmes,that out of certeine gold-mines neere <placeName ref="Quito" rend="italic">Quito</placeName> is digged more gold
+                        <lb/>than earth. Those that haue written the storie of <persName ref="King Atabalip" rend="italic">King Atabalipa</persName>, do agree in this, that he offered so much golde
+                        <lb/>to the Spaniards for his ransome,as the roome wherein he was prisoner would containe. It was two and twenty
+                        <lb/>foot long, and seuenteene foot broad : this he offered to fill so high as he could reach vpon the wall with his
+                        <lb/>longest finger ; or if they thought better (marke also the infinite quantitie of siluer in this region) he offered to
+                        <lb/>fill it twise with siluer euen to the very roofe. It is also recorded , that the Spaniards at their first entrance vpon
+                        <lb/>this countrey, shod their horses with gold and filuer shoes.
+                        <lb/>This region in times past was gouerned by Ingas (which word signifieth Kings, or supreme Gouernours) of
+                        <lb/>whom I finde this catalogue or pedegree in <persName ref="Simon Fernandes" rend="italic">Simon Fernandes</persName>. The first was <persName>MANGOCAPA</persName> ; him the Peruuians
+                        <lb/>denie to haue been borne of a man , supposing that he  was made out of a certaine rocke ,  which is to be seene
+                        <lb/>nere <placeName ref="Cusco" rend="italic">Cusco</placeName>. This man of his wife <persName ref="Mama Guaco" rend="italic">Mama Guaco</persName> begat a sonne named <persName>SICHEROCO</persName>. He being more warlike than
+                        <lb/>his father,subdued many bordering nations,and enlarged the limits of his Empire. Ofhis wife <persName ref="Mama Cura" rend="italic">Mama Cura</persName> he had
+                        <lb/>issue <persName>LOCVCOPANGVE</persName>, the third <persName>Inga</persName>. This King thought it better to keepe that which his father had got,
+                        <lb/>than with new conquests to augment his dominions. Being very aged he tooke to wife <persName ref="Mama Anauerque" rend="italic">Mama Anauerque</persName>; which
+                        <lb/>brought him forth a sonne, a successor, called <persName>MAYTACAPA</persName>. This successor of his ioyned the prouince of
+                        <lb/><placeName ref="Cusco" rend="italic">Cusco</placeName> to his fathers Empire. This man of his wife <persName ref="Mama Yacchidela" rend="italic">Mama Yacchidela</persName> he begat a sonne named <persName>Capac Yvpangve</persName>. who
+                        <lb/>atchieued nothing worthy of memory. He had also by his wife <persName ref="Mama Cagna" rend="italic">Mama Cagna</persName>, a sonne called <persName>INGARVCA</persName>. But
+                        <lb/>neither did he in all his life any memorable aĉt ; saue that he tooke to wife <persName ref="Mama Micay" rend="italic">Mama Micay</persName>, of whon he begat many
+                        <lb/>sonnes ; concerning one of which named <persName ref="Yahuar Guacinga Iupangue" rend="italic">Yahuar Guacinga Iupangue</persName>, they report this story : Being a childe of three
+                        <lb/>moneths old,he was conueyed away by a certain <persName>Cacique</persName> to be murdered ; but while they were consulting whe-
+                        <lb/>ther they should kill him, or no ; it came to passe that drops of bloud trickled from the infants weeping eyes :
+                        <lb/>which they expounding as a matter prodigious,surceased their intent of murdering him. In the meane time be-
+                        <lb/>ing found by a stranger, and resorted to his father, he proued a most valiant and war like Prince ; insomuch that
+                        <lb/>he subdued many bordering nations. He married <persName ref="Mama Chiquia" rend="italic">Mama Chiquia</persName>, of whom he had issue male <persName>VIRA COCHA</persName>,
+                        <lb/>who succeeded him in his Empire , and inlarged it not a little. After him reigned <persName>PACACOTI</persName> his sonne
+                        <lb/>borne of his wife <persName ref="Mama Yunto Cayan" rend="italic">Mama Yunto Cayan</persName>. This Prince in martiall exploits surpassing all his ancestours, conquered di-
+                        <lb/>uers and sundry nations. He laid the first foundations of the <placeName ref="Castle of Cusco" rend="italic">Castle of Cusco</placeName>. After death he left behind him for
+                        <lb/>his heire <persName>TOPA INGA YVPANGVE</persName> begotten of his wife <persName ref="Mama Anabarque" rend="italic">Mama Anabarque</persName> ; who not only finished the castle
+                        <lb/>that was founded by his father,but treading also in his warlike steps,he wan from his neighbours the kingdoms
+                        <lb/>of <placeName ref="Chili" rend="italic">Chili</placeName> and <placeName ref="Quito" rend="italic">Quito</placeName>, annexing the same to his crowne. These common high wayes most admirable to the world,
+                        <lb/>from <placeName ref="Cusco" rend="italic">Cusco</placeName> to <placeName ref="Charchas" rend="italic">Charchas</placeName>,and so to <placeName ref="Chili" rend="italic">Chili</placeName>, he was the first author of ; which being all the way built of Chasqui (or as we
+                        <lb/>terme them,woodden pile) he made the iourney very short : for by the benefit hereof he marched with a com-
+                        <lb/>pany of speedy footmen (a thing incredible in our eares) the space of 120 leagues in three dayes : (for before the
+                        <lb/>Spaniards comming, the inhabitants neuer knew what beasts of cariage meant.) This King left behinde him a-
+                        <lb/>boue 150 sonnes. But <persName>GVAINA CAPA</persName> whome he had by his wife <persName ref="Mama Oclo" rend="italic">Mama Oclo</persName>,he ordeined to be his heire : who,
+                        <lb/>albiet he had a father so valourous, and so renowmed both in peace and warre ; yet by his braue exploits he far
+                        <lb/>surpassed him : for he extended the bounds of the Peruuian Empire a great way farther than before. The Com-
+                        <lb/>mon wealth he reduced into a better forme,he reformed many lawes,and some he ordained anew. He tooketo
+                        <lb/>wife <persName ref="Coiac Pilico" rend="italic">Coiac Pilico Vaco</persName> ; by whom when he could haue no issue , he maried diners others : of which wiues he begat
+                        <lb/>sonnes not only equall , but superiour in number to those of his father ; the eldest whereof was <persName>GVASCAR</persName>,
+                        <lb/>whose mothers name was <persName ref="Raua Oclo" rend="italic">Raua Oclo</persName>. He had also another sonne named <persName>ATABALIPA</persName>. Between these two
+                        <lb/>brothers some dissention arising about the gouerment of the kingdome, <persName ref="Atabalipa" rend="italic">Atabalipa</persName> reaming in <placeName ref="Cass. Malco" rend="italic">Cass. Malca</placeName>, and
+                        <lb/><placeName>Guascar</placeName> in <placeName ref="Cusco" rend="italic">Cusco</placeName>; <persName ref="Atabalipa" rend="italic">Atabalipa</persName> marching with an army agaisnt his brother, became Viĉtor,tooke him,and caried him
+                        <lb/>captiue to <placeName ref="Cusco" rend="italic">Cusco</placeName>, in which place he afterward put him to death, and was there himselfe also burned by the Spa-
+                        <lb/>iniards. This was the end of these two brothers. Whereupon <persName ref="Ingo" rend="italic">MANGO Ingo</persName> a third brother tooke the gouern-
+                        <lb/>men
+                        
+                    </ab>
 
-<pb facs="#f034" />
-<ab>
-<lb />--TEI Transcription for Seq.35
-</ab>
+                <pb facs="#f034"/>
+                <ab><!--Transcribed by Chad Younker -->
+                    
+                    <lb/><lb/><title type="map">PERVVIAE AVRIFERÆ REGIONIS TYPVS></title>
+                    <lb/><title type="map">Didaco Mendezio aui Fore .</title> </ab>
 
-<pb facs="#f035" />
-<ab>
-<lb />--TEI Transcription for Seq.36
-</ab>
+                <pb facs="#f035"/>
+                <ab>
+                    <lb/>--TEI Transcription for Seq.36 </ab>
 
-<pb facs="#f036" />
-<ab>
-<lb />--TEI Transcription for Seq.37
-</ab>
+                <pb facs="#f036"/>
+                <ab><!--Transcribed by Emily Munter -->
+                    
+                    <lb/><ab><title type="text">OF SCOTLAND.</title></ab>
+                    
+                    <ab><lb/><placeName><seg style="decorInit">S</seg>COTLAND</placeName>, the North part <placeName><hi rend="italic">Brittaine</hi></placeName>, anciently called <placeName><hi rend="italic">Albaine</hi></placeName>, and is of the first inhabitants, (which
+                        <lb/>they call the wilde Scots, and dwell more in within the land, retaining yet the old language,) at this day cal-
+                        <lb/>led <placeName><hi rend="italic">Albaine</hi></placeName>, was formerly called of the Romanes, <placeName><hi rend="italic">Britannia</hi></placeName> minor and secunda, as <persName><hi rend="italic">Lhoyd</hi></persName>doth gather out of
+                        <lb/><persName><foreign xml:lang="la"><hi rend="italic">Sextus Rufus</hi></foreign></persName>. This country is divided into 2. parts, by the rough &amp; craggy mount <placeName><hi rend="itlalic">Grampius</hi></placeName>, (now <placeName><hi rend="italic">Grantz-
+                                <lb/>heen</hi></placeName>) whereof <persName><hi rend="italic">Tacitus</hi></persName> maketh mention. For it beginning at the German ocean, neere the mouth of the ri-
+                        <lb/>ner <placeName><hi rend="italic">Dee</hi></placeName>, coasting along by <placeName><hi rend="italic">Aberden</hi></placeName>, through the middest of the country toward the Irish-sea, staieth at the
+                        <lb/>lake <placeName><hi rend="italic">Loumond</hi></placeName>. This Mountaine was sometime the bound of the kingdome of the Pikes and Scottes. </ab>
+                    
+                    <ab><lb/><placeName><hi rend="italic">Scotland</hi></placeName> is fuller of mountaines and more barren then <placeName><hi rend="italic">England</hi></placeName>: Yet euery where it hath many commo- 
+                        <lb/>dious ports and hauens. For so is this country embraced of the armes of the sea, that there is no house in it,
+                        <lb/>as <persName><hi rend="italic">John Maior</hi></persName> affirmeth, which is aboue twentie leagues distant from the dalt water. In the vallies are Lakes,
+                        <lb/>meeres, pooles, riuers and fountaines well stored with sundrie sorts of fish. In the mountaines are champion plaines, yeelding great 
+                        <lb/>store of pasture for cattell, and woods abounding with plenty of Deere. By the meanes of which commondities it hath been so maintai-
+                        <lb/>ned, that hitherto it might neuer be wholly conquered : For in any eminent danger they presentlie flie to the woods and bogges, for
+                        <lb/>fuccour and refuge, where they haue of venison and fish suifficient store for prouifion of viktuall. </ab>
+                    
+                    <ab><lb/><placeName><hi rend="italic">Scotland</hi></placeName> hath many wonders, whereof some we haue heere set downe out of <persName><hi rend="italic">Hector Boethus</hi></persName>. In <placeName><hi rend="italic">Galloway</hi></placeName> faith he, is a lake called 
+                        <lb/><placeName><hi rend="italic">Myrtoun</hi></placeName>, part of whofewater in the winter freezeth as other waters do, the other part was neuer knowne to haue beene frozen in the
+                        <lb/>greatest frosts thar euer were. In the country of <placeName><hi rend="italic">Carict</hi></placeName> there are very great and large Oxen, whose flesh is verie tender and of a pleasant
+                        <lb/>and delicat tast: Besidesthat, the fatteueuer waxeth hard, but is always thinne in the manner of liquid oile. The Sea that washeth the coast of this prouince, is very rich of oisters, herrings, congers, cockels, and other such like fishes. In the prouince of <placeName><hi rend="italic">Coyl</hi></placeName> about ten
+                        <lb/>miles from the town <placeName><hi rend="italic">Aer</hi></placeName>, is a Stone, hardly twelue foot high, of 33. cubites thick, called of the inhabitants, The deafe stone: For al-
+                        <lb/>though you shall make neuer so great a noise, nay if one shall shoote off a peece of ordinance on the one side, it shall hardly beheard on
+                        <lb/>the other side, except one bee a good way off from it, for they the found may easily be percieued. In <placeName><hi rend="italic">Lennox</hi></placeName>, which <persName><hi rend="italic">Ptomeley</hi></persName> calleth
+                        <lb/><placeName><hi rend="italic">Lelgouia</hi></placeName>, (<placeName><hi rend="italic">Lelonnona</hi></placeName>, as I conceiue out of <persName ref="#Ptolemey"><hi rend="italic">Ptolemey</hi></persName>, but I thinke our authour meant <placeName><hi rend="italic">Selgouil</hi></placeName>, which is farre from this place) there is
+                        <lb/>a very great lake, which they call <placeName><hi rend="italic">Loumond</hi></placeName>, about twenty foure miles long, and eight miles broad; It conteineth thirtie Ilands, where-
+                        <lb/>of diuers have villages well inhabited, with Churches and Chappels dedicated to the service of Almighty <persName type="fic">God</persName>. In this three things
+                        <lb/>are especially worth the obseruation. For the fishes there, most wholesome and good, haue no finnes. The water oft times, when the 
+                        <lb/>winds are most calme and still, is so boisterous and rough, that it affraieth the best experienced watermen from putting forth to crosse
+                        <lb/>the same: For the wind being alaied the boates are taken in their middle-course, and are tossed with such danger, that except some com-
+                        <lb/>modious hauen shall fortune to be neere hand, many times they are ouerturned and crast away. Lastly, there is an iland in it, very good
+                        <lb/>pasture for the feeding of cattell, which swimmeth and moueth euery way as the winds driue. It is credibly reported, that there is a
+                        <lb/>stone which growth in <placeName><hi rend="italic">Argadia</hi></placeName> (<placeName><hi rend="italic">Argathalia</hi></placeName> or <placeName><hi rend="italic">Argile</hi></placeName>) which if it be couered but a while with straw and flax, it will set it on fire. At
+                        <lb/><placeName><hi rend="italic">Slanis</hi></placeName>, and castle in <placeName><hi rend="italic">Buquham</hi></placeName>, there is a cause of a strange nature. For the water that droppeth into it continuance of time is turned into
+                        <lb/>a very white stone; and if within a certaine number of years they should not be taken out, it would haue been long since filled vp with
+                        <lb/>them. In this prouince there is no ratte euer seene; and if so be any should be brought in thither, it will not by any meanes liue there.
+                        <lb/>In the country of <placeName><hi rend="italic">Fife</hi></placeName> great store of a kind of blacke stone is digged out of the earth, (we call it sea-coale) a most excellent kind of fuell. 
+                        <lb/>At the mouth of the riuer <placeName><hi rend="italic">Forth</hi></placeName>, in the maine sea there is a very high rocke, out of whose toppe a spring of fresh water, (a great miracle
+                        <lb/>of nature) doth runne abundantlie. About two miles distant from <placeName><hi rend="italic">Edenburgh</hi></placeName>, is a spring, vpon the toppe of whose water, droppes of oile,
+                        <lb/>do continually swimme, in such sort, that if you take none from off it, there will be neuer the more: and if you take ought from thence, 
+                        <lb/>there will be neuer the lesse. This oile is good against the roughnesse of the skinne. Thus farre of the strange things of this Relame. 
+                        <lb/><placeName><hi rend="italic">Scotland</hi></placeName> in the countrie of <placeName><hi rend="italic">Drisdaile</hi></placeName> hath a mine of Gold, in the which also is found that which they commonly call Lazure. It hath al-
+                        <lb/>so mines borth of Iron and Lead. </ab> </ab>
 
-<pb facs="#f037" />
-<ab>
-<lb />--TEI Transcription for Seq.38
-</ab>
+                <pb facs="#f037"/>
+                <ab><!--Transcribed by Emily Munter -->
+                    
+                    <lb/><title type="map"><foreign xml:lang="la">SCO<lb/>
+                            <lb/>TIÆ TA
+                            <lb/>BVLA</foreign></title> </ab>
 
-<pb facs="#f038" />
-<ab>
-<lb />--TEI Transcription for Seq.39
-</ab>
+                <pb facs="#f038"/>
+                <ab><!-- Transcribed by: Perla Hernandez -->
+                    
+                    <lb/><title>Of ENGLAND</title> 
+                    <lb/> <seg style="decorInit">T</seg>He South Pare of the Iland of <placeName>Britaine</placeName> , is, as we haue faid before, divided into two parts.
+                    <lb/> That Part which is toward the East, abutting vpon the <placeName>German Ocean</placeName>, is of the Angles, a people
+                    <lb/> of the Saxons which feated theemfelues there, in their language called ANGLIA , or <placeName>England</placeName> ,
+                    <lb/> that is , the Angles Land . The Weft part, which is feuered from that other by the rivers
+                    <lb/> <hi rend="italic">Seuern</hi> and <hi rend="italic">Dee</hi>, and doth vse the ancient Brittish tongue , is of the same Angles or
+                    <lb/> Englishmen called , Wallia or <placeName>Wales</placeName> : yet the Brittan or Welshman called himselfe Cumro ;
+                    <lb/> and his country <placeName>Cumria</placeName> ; the English Saissons ; and their country, know, or ar leaft they will not
+                    <lb/> acknowledge, what England or an Englishman doth meane : So great difference there is
+                    <lb/> betweene the languages of the feuerall nations of this Iland . All this South part, England,
+                    <lb/> I meane, and Wales, I meane Wales, hath their proper king vnto whom many Dukes , Marquelles , Earles , Barons and great Noblemen are fubiect and obedient. It is a countrie at all
+                    <lb/> times of the yeare most kind and temperate. The Aire is thicke, and so it is much fubiect to
+                    <lb/> windes, clowdes and raine : and therefore in regard of thicknesse of the aire it is neither opprest
+                    <lb/> with too much heat or too much cold. For it is found true by experience that although it be more
+                    <lb/> northerly than <placeName>Brabant</placeName> , <placeName>Flanders</placeName> , and other forrein countries , yet heere the winter is neuer so
+                    <lb/> bitter nor the frost so eger as in those parts. It hath eerie where many hilles, (without wood and
+                    <lb/> and water,) which notwithstanding do bring forth every small and short graffe, an excellent feed
+                    <lb/> for sheep: and therefore infinite flockes of sheep do bespread them, which either by reason of
+                    <lb/> the kindness of the aire, or goodness of the soile , do yield most soft wooll farre finer than those
+                    <lb/> of other countries. And for that this country breedeth neither woolues nor any rauenous beast,
+                    <lb/> you shall fee in diuers places flocks of sheepe vpon the hilles, and dales, greene pastures,
+                    <lb/> commons, fallowes, and corne fields ; into which after the crop is off by a certaine ancient
+                    <lb/> custome doth put in his cattell in common, to wander heere and there without shepheard. This
+                    <lb/> indeed is that Golden fleece, in which especially the riches of the inhabitants doth conflict : for
+                    <lb/> an huge masse of gold an filuer , is by merchants , which thither flocke from all quarters for such
+                    <lb/> like wares, yearly brought into the Iland , and there doth continnally rest , for that it is by
+                    <lb/> proclamation forbidden that no man may carry any money out of the realme . It aboundeth alfo
+                    <lb/> with all forts of cattell, except asses, mules , camels , and elephants . There is no place of the
+                    <lb/> world greater and larger doggers, nor better. </ab>
+                <ab>
+                    <lb/> The foile is very fatte and fertile , naturally bringeth fourth , beside all forts of corne and pulse,
+                    <lb/> all maner of things, onely the firre-tree, and , as C amp Sar faith , the beech tree, although that
+                    <lb/> now it fath in diuerse places plenty of beeches. Theay-green bay tree doth in these Northern countries no where thriue better. Such abundance of Rosemary heere doth grow in all places
+                    <lb/> that so high, that they oft times do fence their gardens therewith. Winethey haue none, for the
+                    <lb/> grapes seldome heere do ripen, and is amongst them planted rather for shade and pleasure,
+                    <lb/> then for his fruit and profit. There is no country in <placeName>Christendome</placeName> more Crowes than heere, a king of fowle very harmful : for it doth not onely spoile the ripe and standing corne , but assoone
+                    <lb/> as it is shotte they will stocke and digge it vp with their billies, so that the husbandmen are saine
+                    <lb/> at that time of the yeare to set Boies in the fields with bow and arrows for they are not afraid of
+                    <lb/> the mens voices to skarre them away </ab>
+                <ab>
+                    <lb/> The Ocean or maine sea , which beateth vpon the coast of the Iland , aboundeth with all maner
+                    <lb/> of fish : of which the <hi rend="italic">Lucius</hi> or <hi rend="italic">Pike</hi> , as they commonly call it, they estemme as a deinty dish,
+                    <lb/> and therefore they oft take it out of fenny pooles and riuers, and put it into their fishponds and
+                    <lb/> weares ; where being purged and cleared from that muddy sauour , feed with eels and other
+                    <lb/> little fishes, he groweth exceeding fatte and of a holesome and pleasing tast. This filth (which is a a very strange thing) being brought aliue into the fishmarket to be fold, they open his belly with
+                    <lb/> a knife, to shew how fatte he is : if he be not hold, yet of that wound he dieth not, but the slitte
+                    <lb/> being fewed vp , and prefently put into the pond, amongst the slimie trenches, it is by and by
+                    <lb/> healed againe. There are no where in all the world either more daintie oisters, or greater store. </ab>
+                <ab>
+                    <lb/> Ityeeldeth also Gold, Siluer Copper, and Iron, although no great quantitic of either fort. But of
+                    <lb/> Lead and Tinne , (the Latines call that <foreign xml:lang="la">plumbum nigrum, this plumbum album</foreign>) in their kind of
+                    <lb/> best, heere found in great abundance , and from thence is transported to forrein nations. </ab>
+                <ab>
+                    <lb/> The people are tall of stature, well fauoured and faire countenauced , for the most part gray eied, and as in maner of pronunciation they much resemble the Italian, so in proportion and feature of body and maner they little or nothing differ from them.
+                    <lb/> They shape their apparell much-what after the French fashion. The women most faire and
+                    <lb/> beautiful, do go very decently and comlily attired. They feed most-what on flesh. The drinke
+                    <lb/> which they vse , and do make of mair, is indeed very good, holesome and pleasant ; much
+                    <lb/> sought after in the Low countries, and therefore conueied theither in great abundance. At their
+                    <lb/> meales both dinner and suppers they fare well, daintilie, liberallie, and are very merrie and
+                    <lb/> pleasant. In warre they are encourgous and hardie, good archers, and cannot abide delaies and
+                    <lb/> lingring ; and therefore when they ionie battell and come to blowes, one part shall soone be vtterly ouerthrowne , for the conquerer seiseth all in to his hands. They build on castles ; yearthose which their auncestours haue built in former ages, and now are decaied , ruinous and readie to fall , they care not for the reedifying and vpholding of them. Cities they haue, and
+                    <lb/> many faire townes, goodly hamlets, streets, and villages. There chiefe City , mart-towne , and
+                    <lb/> imperiall seat of their kinges is <placeName>L O N D O N</placeName> , situate vpon the riuer of the <hi rend="italic">Thames</hi> : ioined
+                    <lb/> with a faire stone bridge of twenty piles, very goodly arched. Vpon this bridge are houses so
+                    <lb/> built of ech fide , that is seemeth almost to be continuall street , not a bridge. This of the nature
+                    <lb/> of the soile, temperature of the aire , manners and behauiour of the people , we haue for the
+                    <lb/> most part gathered out of <persName>polydorevirgil</persName> his historie of <placeName>England</placeName> : for he heath very curiously
+                    <lb/> there described this Iland. In <placeName>England</placeName> these things are famous and worth the obseruation, as
+                    <lb/> this versesheweth, <foreign xml:lang="la">mons amp fons amp pons, ecclesia, femina, lanz</foreign> : of riuers, and mountains,
+                    <lb/> stone bridges and wooll : Faire women, Churches, and <placeName>England</placeName> is full. </ab>
+                <ab>
+                    <lb/> <placeName>IRELAND</placeName> , is subiect to the crowne of <placeName>England</placeName> , so are diuers other lesser iles, as Wight,
+                    <lb/> man , <placeName>Anglesey</placeName>, (the ancient feat of Druydes, the Welthmen call it, <placeName>Tirmonmam cumry</placeName>, man of
+                    <lb/> the mother of <placeName>Wales</placeName> , the Latines, this Mona, that other Menavia) and those which now call the
+                    <lb/> sorlinges (the Greeks called them Cassiterides.) Gernsey and Gersey with other small islands
+                    <lb/> about them, although they be hard vpon the coast of <placeName>France</placeName> , yet they do belong vnto
+                    <lb/> <placeName>England</placeName>. <persName>Humfrey Lhoy</persName> hath so curiously described <placeName>England</placeName> together with the antiquities
+                    <lb/> there of, that other before him may iustile seeme to be accused of great negligence. Him did
+                    <lb/> <persName>Alexander Neuill</persName> follow in his historie of the rebellion in <placeName>Norffolke</placeName>, which he intituleth <title type="book">Norwicus</title>.
+                    <lb/> <persName>Daniel Rogers</persName> my kinsmanthath written a booke of the maners, lawes and customes of the
+                    <lb/> ancient Brittians. The fame author is also about to write of the command and iurisdication that the Romanes hadin Brittane. </ab>
 
-<pb facs="#f039" />
-<ab>
-<lb />--TEI Transcription for Seq.40
-</ab>
+                <pb facs="#f039"/>
+                <ab>
+                    <lb/>--TEI Transcription for Seq.40 </ab>
 
-<pb facs="#f040" />
-<ab>
-<lb />--TEI Transcription for Seq.41
-</ab>
+                <pb facs="#f040"/>
+                <ab><!-- Transcribed by: Ollie Mainguy -->
+                    
+                    <lb/><title>VVALES</title>
 
-<pb facs="#f041" />
-<ab>
-<lb />--TEI Transcription for Seq.42
-</ab>
+<lb/>The Discourse of this province, we haue composed out of a
 
-<pb facs="#f042" />
-<ab>
-<lb />--TEI Transcription for Seq.43
-</ab>
+certaine fragment of our singular good
 
-<pb facs="#f043" />
-<ab>
-<lb />--TEI Transcription for Seq.44
-</ab>
+<lb/>friend <persName rend="italic">Humfrey Lhoyd</persName>,
 
-<pb facs="#f044" />
-<ab>
-<lb />--TEI Transcription for Seq.45
-</ab>
+which not long since wee caused <persName rend="italic">Birkman</persName> to
 
-<pb facs="#f045" />
-<ab>
-<lb />--TEI Transcription for Seq.46
-</ab>
+imprint, for the benefit of those
 
-<pb facs="#f046" />
-<ab>
-<lb />--TEI Transcription for Seq.47
-</ab>
+<lb/>that are students of Geography.
 
-<pb facs="#f047" />
-<ab>
-<lb />--TEI Transcription for Seq.48
-</ab>
+<placeName>Cambria</placeName>, faith he, the third
+ 
+part of <placeName
 
-<pb facs="#f048" />
-<ab>
-<lb />--TEI Transcription for Seq.49
-</ab>
+rend="italic">Britaine</placeName>, is divided from
 
-<pb facs="#f049" />
-<ab>
-<lb />--TEI Transcription for Seq.50
-</ab>
+<lb/><placeName rend="italic">Lhoëgria</placeName>, (or
 
+<placeName rend="italic">England</placeName> if you
+ 
+pelse to call it) by the riuers
+
+<placeName rend="italic">Seuern</placeName> and
+
+<placeName>Dee</placeName>,otherwise it is on all parts
+
+<lb/>confined with the Irish sea
+ 
+(the Geographers commonly call
+
+it <placeName rend="italic">Oceanus Vergiuius</placeName>) it was so named (as
+
+<lb/>they dreame) of <persName rend="italic">Camber</persName>,
+
+the third sonne of <persName rend="italic">Brute</persName>. The Welshmen call it
+
+<placeName rend="italic">Cymri,</placeName> the English <placeName
+
+rend="italic">Wales</placeName>,
+
+<lb/>and the Latin <persName>Wallia</persName>. This part only
+
+of this whole <placeName>Brittsh island</placeName>
+ 
+doth stil enjoy the most an-
+
+<lb/>-cient inhabitants being indeed the true naturall
+
+Brittans: and do yet retain the Brittish tongue,
+
+<lb/>and cannot speak one word of English, which is a language
+
+made especially of the mixture of the Dutch and French
+
+<lb/>tongues. <placeName rend="italic">Wales</placeName> they
+
+do at this time diuide into three prouinces, <placeName rend="italic">Vendoth,
+
+Powise-land, and Dehenbarth</placeName>. Vnder <hi rend="italic">Venedoth</hi> the
+
+<lb/>ile <placeName rend="italic">Anglesey</placeName>, (famous
+
+long since,
+ 
+and accounted for the ancient seat of the <placeName
+
+rend="italic">Druides</placeName>,) is conteinded. The inhabitants in
+
+<lb/>course of life and fashion
+ 
+of apparel do follow the
+
+English: and are an idle people not willing to labour or take pains,
+
+<lb/>bragging much of their gentilitie, and do giue themselves
+
+rather to the feruice of Noblemen and to follow the
+ 
+court,
+
+<lb/>than to trades and occupations. Heere hence it is that you
+
+shall find new Noblemen throughout all <placeName
+
+rend="italic">England</placeName>, which hath
+
+<lb/>not the greatest part of his followers {&amp;} seurants
+
+(in which the Englishmen do surpasse any other nation whatsoeuer)
+
+<lb/>Welshmen borne: for being men that are fed with whitemeats
+
+or butter {&amp;} cheese, they haue nimble {&amp;} able bodies, fit for
+
+<lb/>any maner of suruice. Moreouer being men of haughty minds,
+
+and in extreme penury and beggary challenging vnto
+
+<lb/>themseluse to be nobly descended, they delight rather than
+
+go brauein apparel (like vnto the Spaniard) then to
+ 
+get goods
+
+<lb/>or pamper their bellies, and do soone learn courtlike
+
+behauior, and therefore they are of the English Nobility for ser-
+
+<lb/>uice preferred before the English. Yet of late heere they
+
+haue vfed themselues to dwell in cities, to learn occupations, to
+
+<lb/>trade as merchants, to go plough, and to do any manner of
+
+business good for the common-wealth as well as the En-
+
+<lb/>glish: nay in this thing they excell them, that there is
+
+no man so poore amongst them, but for a while will set his sonnes
+
+<lb/>to schole to learn to write
+ 
+and read, and those whom they
+
+find to be apt, they fend to the Vniuersities. {&amp;} cause them
+<lb/>for the most part to giue their minds to the study of
+
+ciuill law,
+ 
+are Welshmen borne. You shall find also
+ 
+very
+
+<lb/>few of the common and meaner sort of people but can read
+
+and write in his owne language, and after their fashion
+
+<lb/>play vpon the Welsh harpe.
+ 
+Now also they haue the Bible,
+
+and common praier booke printed in their owne tongue, a
+
+<lb/>language, as we said, vled
+ 
+of their ancestors and wholly
+
+different from the English. And as in old time long
+ 
+since be-
+
+<lb/>ing a people (as <persName
+
+rend="italic">Tacitus</persName> reporteth) impatient of the leaft wronts that
+
+might be offered, they were alwaies together by
+
+<lb/>the eares and cutting one anothers throates; so now for
+
+feare of law, (to which they are more obedient, then
+ 
+any other
+
+<lb/>nation) they will wrangle and contend with one another, as
+
+long as they are with a groate. These few obseruations
+
+<lb/>we haue gleaned out of Lhoyd, to whom we fend the
+
+Reaeder that desireth more of the particulars of this country. <persName
+
+rend="italic">Sylue-
+
+<lb/>ster Gerrard</persName>, a
+ 
+Welshmen hath
+
+described<placeName rend="italic">VVales</placeName>
+ 
+in a feuerall treatise. Read
+
+also the Iournall of <placeName rend="italic">VVales</placeName>. Moreover
+
+<persName rend="italic">VVilliam of
+
+<lb/>Newbery</persName>
+ 
+in the
+ 
+5. chap. Of his 2. booke hath
+
+many things
+ 
+of the nature of this country, {&amp;} manners of the people. To these
+
+<lb/>you may adioine <persName rend="italic">Ployd.
+
+Virg</persName> {&amp;} those things with<persName rend="italic">Robert Cenalis
+
+</persName>
+ 
+hath written in the summe of his 2. booke, de re Gallica.
+
+<lb/>This <placeName>Cymri</placeName>, or (as the English call
+
+it) <placeName rend="italic">VVwales</placeName> belongeth (that we may heere by
+
+the way fay
+ 
+fomething of this) by an heire, I meane,
+ 
+who is to fue
+
+<lb/>ancient decree, to the <persName>King of
+
+Englands</persName> eldest fonne, or daughter if he
+ 
+faile to the Kings
+
+<lb/>ceed next after him : and he is called afloone as he is
+
+born,<persName rend="italic"> The Prince of VVales</persName> : and gthat is the
+
+same sense,
+ 
+as in<placeName rend="italic">Spaine</placeName>
+
+<lb/>and <placeName rend="italic">Portugal</placeName> they
+
+call the Kings heirem <persName>The Prince</persName>; and in
+
+<placeName>France</placeName> <persName>The Dolphin</persName>.
+
+<lb/><persName rend="italic">Ieffery of Monmouth</persName>
+
+writeth, that in thefe parts of <placeName>VVales</placeName> neere the riuer of
+
+<placeName>Seuern</placeName>, there is a poole which the country peo-
+
+<lb/>ple call, <placeName rend="italic">Lingiuine</placeName>.
+
+This, faith
+ 
+he, when the sea sloweth into it, enterteineth the waters like a
+
+bottomlesse
+ 
+gulte, and so
+
+<lb/>drinketh vp the waues that
+ 
+it is neuer full, nor euer
+
+runneth ouer. But when the sea ebbeth, the waters which before it
+
+<lb/>had fwallowed do well like
+ 
+a mountaine, which then do dafh
+
+and run ouer the banks. At which time it all the people
+
+<lb/>of that hire hould fand any
+ 
+thing neere the poople, with
+
+<lb/>their faces toward it, othat the water hall but dath into
+
+their clothes and apparell, they hall hard to be able to auoid the danger, but that
+
+they halbe drawne into the poole.
+
+<lb/>But if ones backe halbe toward it, there is no danger at
+
+all, although he hould tsand vpon the very edge of the fame.
+
+<lb/>This is the story, I haue nam'd the authour, let him
+
+approue the
+ 
+truth of the fame. Of <placeName>Mona</placeName> the iland vpon the
+
+shore of this
+
+<lb/>also<persName rend="italic">Iohn Leland</persName> in his
+<hi rend="italic">Genethliacon</hi> of <persName rend="italic">Edward Prince of
+
+VVales</persName>, thus writeth: This Iland faith hee, being conquered by the
+
+<lb/>English, change the name, and was called
+
+<placeName>Anglesey</placeName>, that is, the iland
+ 
+of Englifhmen.
+
+<placeName>Polydore Virgill</placeName>, a man of great reading adn good
+
+<lb/>iudgement in many matters,
+ 
+is of another opinion. Hee
+
+laboureth with all his forces to proue <persName>Menauia</persName> to be
+
+<placeName>Mona</placeName>. If the name, which yet
+ 
+it
+
+<lb/>retaineth: If the citie <placeName>Caernaruon</placeName>.
+
+Which is over against it upon the maine, do take his
+ 
+denomination from here and is
+
+called Auron for
+
+<lb/>Ar-mon: if that lame very hort cut over, of which the
+
+Roman writers do speake: if the nesse or promontorie
+ 
+Pen-mon, that is, as the
+
+<lb/>word signifieth, The head of <placeName>Mona</placeName>:
+
+if the huge
+ 
+bodies of trees, and rootes coverered ouer with land, which daily are
+
+digged out of the hore of
+
+<lb/>Tir-mon: If the fire-frees of maruailous length, which
+
+in qually grounds are hcere adn there found within the earth in this Iland, do
+
+<lb/>not sufficently proue that
+ 
+that was anciently called
+
+<placeName>Mona</placeName>, which now we call Angleley, I know not what to say
+
+more then that I haue read
+
+<lb/>this in the 14. Booke of <persName>Cornelius
+
+Tactius</persName> his <foreign>Annales,Excifiq, luci aeuis uperftitionibus
+
+facri,</foreign> &amp; Feeling the woods conferated to
+
+<lb/>superstitious seruices, the
+ 
+same
+
+<placeName>Leland</placeName> in another place hath
+ 
+thefe verfes of this Iland. </ab>
+
+                <pb facs="#f041"/>
+                <ab>
+                    <lb/>--TEI Transcription for Seq.42</ab>
+
+                <pb facs="#f042"/>
+                <ab><!--Transcribed by: Maggie Handren-->
+                    
+                    <title type="map" ref="#ireland">IRELAND</title> 
+                    
+                    <lb/><placeName ref="#ireland"><seg style="decorinit">I</seg>Reland</placeName>, which the Greekes and Latines call <placeName ref="#ireland"><hi rend="italic">HIBERNIA</hi></placeName>, others <placeName ref="#ireland"><hi rend="italic">IVERMA</hi></placeName> and <placeName ref="#ireland"><hi rend="italic">IERNA</hi></placeName>, the Irish them-
+                    <lb/>selues call <placeName ref="#ireland"><hi rend="italic">ERYN</hi></placeName>. From hence strangers, taking it from the mouth of the English, which pronounces, the
+                    <lb/>second vowell with the same sound that other nations do foundi, the third vowell, haue made, as it seemeth
+                    <lb/><hi rend="italic">stynlanot</hi>, compounded, as is apparent, of the Irish Eria, and the Saxon or Dutch Landt, which after-
+                    <lb/>ward was contracted, for more commodity of speach and roundnesse of pronunciation, into <placeName ref="#ireland" rend="italic">Irland</placeName>, from
+                    <lb/>whence the Latines framed <placeName ref="#ireland"><hi rend="italic">IRLANDIA</hi></placeName>. The fist inhabitants which seated themselues in this Iland came
+                    <lb/>hither, as may be easilly demonstrated from <placeName ref="#britain"><hi rend="italic">Brittaine</hi></placeName> or <placeName ref="#britain" rend="italic">England</placeName>, not from <placeName ref="#spain" rend="italic">Spaine</placeName>, as some most absurdly
+                    <lb/>haue written. For the abridgement of <persName ref="#starbo" rend="italic">Strabo</persName> doth flatly call these ilanders, <placeName ref="#britain" rend="italic">Britaines</placeName>: and <placeName ref="#britain" rend="italic">Diodorus Siculus</placeName>
+                    <lb/>faith that <placeName ref="#ireland" rend="italic">Irin</placeName> is part of <placeName ref="#irealnd" rend="italic">Britaine</placeName>: wherefore it was iuftly of all old writers called, <placeName ref="#britain" rend="italic"><foreign xml:lang="la">INSVLA BRITANNIA</foreign></placeName>,
+                    <lb/>One of the <placeName ref="#britain" rend="italic">Brittihiles</placeName>. About the yeare of <persName type="historical" rend="italic">CHRIST</persName>, 400. in the daies of <persName rend="italic">Honorius</persName> and <persName rend="italic">Arcadius</persName> the Em-
+                    <lb/>perours, at what time the <placeName rend="italic">Roman Empire</placeName> began to decline, the Scottes, a second nation entered <placeName ref="#ireland" rend="italic">Ireland</placeName>, and planted themselues as O-
+                    <lb/>rosius writeth, in the North parts, whereupon  it was of them called, <placeName rend="italic">Scotland</placeName>. <persName rend="italic">Syluesfer Gyralous Cambrensis</persName> is about 400. yeares
+                    <lb/>since described this iland in a seuerall treatise. But because that this booke as yet is not set forth and therefore not common and euery
+                    <lb/>where to be gotton, we will out of it gather so much as this narrow roome may conteine, not doubting but we shall worthily deserue
+                    <lb/>great thanks at the readers hand for the same. Listen therefore to his words:</ab>
+                <ab>
+                    <lb/><placeName ref="#ireland" rend="italic">Ireland</placeName>, next after <placeName ref="#britain" rend="italic">England</placeName> the greatest Iland of the knowne world, hath the greater <placeName ref="#britain" rend="italic">Britaine</placeName> vpon his East side, vpon the West on-
+                    <lb/>ly lieth the vast and wide Ocean; on the North three daies saile from the coast of <placeName ref="#ireland" rend="italic">Ireland</placeName> lieth <hi rend="italic">Island</hi>, of all the Northren iles by far the
+                    <lb/>greatest. <placeName ref="#britain" rend="italic">Britane</placeName> is almost twice as great as <placeName ref="#ireland" rend="italic">Ireland</placeName>: for seeing that the length of both runneth the same way from South to North;
+                    <lb/>that is, about 800. miles long, and about 200. miles broad: this from <placeName rend="italic">Brendam hilles</placeName> to the iles <placeName rend="italic">Columbine</placeName> otherwise called <placeName rend="italic">Thorach</placeName>, is
+                    <lb/>about eight dies iourney, that is 400. miles long at the least. <placeName ref="#ireland" rend="italic">Ireland</placeName> conteineth in all 176. Canweds. The word <hi rend="italic">canwed</hi> is a compound
+                    <lb/>word, vsed aswell of the Welch as Irish, and signifieth a circuite of ground conteining within it 100. villages.</ab>
+                <ab>
+                    <lb/>The soile of <placeName ref="#ireland" rend="italic">Ireland</placeName> is vneuen, full of hills and dales, soft and squally, full of woods, bogges and fennes. Vpon the toppes of the
+                    <lb/>highest and steepest hilles you shall oft find great ponds and bogges: yet it hath in some places most goodly plaines and champion, but 
+                    <lb/>in respect of the woods they are very little. The ground is very fatte, and fertile for Corne. The mountains abound with sheepe, the
+                    <lb/>woods are full of Deere: and the whole ile generally is better for pasture, then for eareable grounds, much better I meane, for grasse then 
+                    <lb/>corne. For the kernelles of wheat are heere so dwined and finally, that they may hardly be dressed with any manner of fanne. That which 
+                    <lb/>the Spring-time doth bring forth and flourisheth for a while in Summer, the dripping and watery Autumne will hardly suffer kindly to 
+                    <lb/>ripen or tidily to be inn’d. For this Iland is more subject to blustering winds, outragious stormes of raine and floods, then any other
+                    <lb/>country vnder the cope of heauen. It is very rich of honie and milke. <hi rend="italics">Solinus</hi> and <hi rend="italics">Isidore</hi> affirme that it hath no Bees: but by their league
+                    <lb/>if they had more diligently examined the matter, they might haue on the contrarie written, that it wanteth vines, but is not altogether
+                    <lb/>void of Bees. For this Iland neither now hath, nor euer had any vines: But of Bees it hath, (as any other country) great plenty: which
+                    <lb/>not withstanding would heere, as I thinke, swarme in farre greater number, if it were not for the venemous sowre ewgh-trees which 
+                    <lb/>in all places of the Iland do grow in great abundance.  </ab> 
+                <ab>
+                    <!--Transcribed by: Margaret Hoar--><lb/>The Iland is euery where crossed and watered with many goodly riuers; of which the principall are these: <placeName><hi rend="italic">Auenliss</hi></placeName>, runneth by
+                    <lb/><placeName><hi rend="italic">Dublin</hi></placeName>: <placeName><hi rend="italic">Boand</hi></placeName> (or <placeName><hi rend="italic">Boine</hi></placeName>) through <placeName><hi rend="italic">Methe</hi></placeName>: <placeName><hi rend="italic">Banna</hi></placeName>, through <placeName><hi rend="italic">Vlster</hi></placeName>: <placeName><hi rend="italic">Linne</hi></placeName>, by <placeName><hi rend="italic">Connagh</hi></placeName>: <placeName><hi rend="italic">Moad</hi></placeName>, by <placeName><hi rend="italic">Kenelcunill</hi></placeName>, <placeName><hi rend="italic">Slechey</hi></placeName>, and <placeName><hi rend="italic">Samayr</hi></placeName>: <placeName><hi rend="italic">Mo-</hi></placeName>
+                    <lb/><hi rend="italic">darn</hi> and <placeName><hi rend="italic">Furne</hi></placeName>, by <placeName><hi rend="italic">Keneleon</hi></placeName>: There are also very many other riuers, whereof some issuing forth of the bowels of the earth and from
+                    <lb/>their cleare fountaines, other immediatly rushing forth of lakes and fennes wandring heere and there diuide and part the Iland into ma-
+                    <lb/>ny goodly prouinces and shires. For vnder the foot of <placeName><hi rend="italic">Bladina</hi></placeName> hill (now called <placeName><hi rend="italic">Bliew Blemy</hi></placeName>) three famous riuers do arise, commonly
+                    <lb/>called, <placeName><hi rend="italic">The three Sisters</hi></placeName>, (for they beare the names of three sisters:) <placeName><hi rend="italic">Berne</hi></placeName>, (<placeName><hi rend="italic">Birgus</hi></placeName>, now <placeName><hi rend="italic">Barrow</hi></placeName>) which runneth by <placeName><hi rend="italic">Lechlin</hi></placeName>: <placeName><hi rend="italic">Eoyr</hi></placeName>, <placeName><hi rend="italic">Ne-</hi></placeName>
+                    <lb/><hi rend="italic">orus</hi>, they call it <placeName><hi rend="italic">Nore</hi></placeName>, by <placeName><hi rend="italic">Ossire</hi></placeName>: and <placeName rend="italic">Swyre</placeName>, by <placeName rend="italic">Archfine</placeName> and <placeName rend="italic">Trebagh</placeName>; neere <placeName rend="italic">Waterford</placeName> they kindly salute one another, and so falling
+                    <lb/>into one channell they quietlie toward the sea. <placeName rend="italic">Slane</placeName>, runneth by <placeName rend="italic">Wexford</placeName>: <placeName rend="italic">Boand</placeName>, by <placeName rend="italic">Meath</placeName>: <placeName rend="italic">Auenmore</placeName>, by <placeName rend="italic">Lismore</placeName>: and <placeName rend="italic">Simen</placeName>, by
+                    <lb/><placeName rend="italic">Limiricke</placeName>. And indeed amongst all the riuers of <placeName ref="#ireland" rend="italic">Ireland</placeName>, <placeName rend="italic">Sinnen</placeName> bear'th the bell, not only for his goodly greatnesse, long and diuers
+                    <lb/>wandrings through the country, but also his great plenty of dainty fish. For it ariseth out of a very large and goodly lake, which is diui-
+                    <lb/>deth <placeName rend="italic">Connagh</placeName> from <placeName rend="italic">Munster</placeName>, and spreadeth it selfe into two branches running two contrary waies: one of them <unclear reason="torn" cert="high">te</unclear>nding toward the 
+                    <lb/>South, passeth by the city <placeName rend="italic">Kelleloe</placeName>, and then enclosinge round the citie <placeName rend="italic">Limiricke</placeName>, with a direct course and large streame for an hundred
+                    <lb/>miles and vpward, running between the two mountaines, emptieth it selfe into the <placeName rend="italic">Brendan</placeName> sea. The other not much lesse then the for-
+                    <lb/>mer, diuiding <placeName rend="italic">Meath</placeName> and the farther parts of <placeName rend="italic">Vlster</placeName> from <placeName rend="italic">Connagh</placeName>, running with a crooked course turning this way and that way, at last
+                    <lb/>hideth it selfe in the <placeName>Northren ocean</placeName>: So that this riuer doth separate the fourth and West part of the Iland from the other three, like a
+                    <lb/>midland streame running from sea to sea. For this Iland in former ages was diuided almost into fiue equall parts, namely into <hi rend="italic">North</hi>
+                    <lb/><placeName rend="italic">Mounster</placeName>, <placeName rend="italic">South Mounster</placeName>, <placeName rend="italic">Leinster</placeName>, and <placeName rend="italic">Connagh</placeName>.</ab>
+                <ab>
+                    <lb/>This country hath diuers goodly Lakes. The sea coast aboundeth plentifully with all maner of sea-fish on all sides: the Riuers and 
+                    <lb/>Lakes are stored with great variety of fresh-fishes: especially with these three sorts, Salmons, Trouts, and Eeles. The riuer <placeName rend="italic">Shynen</placeName>
+                    <lb/>swarmeth with Lampreyes. But there are wanting many other sorts of good fresh-fish of other countries, as Pikes, Perches, Gogeons,
+                    <lb/>and almost such fish as come not from the sea or salt waters. On the contrary the Lakes of this Iland haue three kinds of fish, which are
+                    <lb/>no where els to be found. For they are somewhat longer and rounder then Trouts, very white fleshed, passing sauery and and pleasant, very
+                    <lb/>like vnto the <hi rend="italic">Hallibut</hi>, (<hi rend="italic">Vmbra</hi> our authour calleth it) but that they are much bigger headed. There is another kind very like to herrings,
+                    <lb/>aswell for proportion and bignesse, as also for colour and tast. There are a third sort, in all points like trouts, but that they are not spotted.
+                    <lb/>Yet these sorts of fish are only seen in the Summer, in the Winter they neuer appeare. In <placeName rend="italic">Meath</placeName>, neere <placeName rend="italic">Foner</placeName> are three Lakes not farre
+                    <lb/>distant one from another, ech of which hath certaine fish proper to it selfe, not found in any of the other two; neither do they I meane,
+                    <lb/>euer come one at another, although there be most conuenient passages by reason of the riuer which runneth from one to another: nay if
+                    <lb/>it shall chance that the fish of one lake be caried to another, either it dieth within a while after, or returneth vnto his own lake againe.</ab>
+                <ab>
+                    <lb/>This Iland breedeth greater store of Falcons, Hobbies, and sparrow-hawkes, then any other countrie whatsoeuer. Heere Eagles are
+                    <lb/>as common, as kites are in other countries: and they flocke together in such companies, that oft times you shall find an hundred in one
+                    <lb/>companie. Heere are also great store of those fowles which they call <hi rend="italic">Bernacles</hi>, which nature bringeth forth in a strange and woonder-
+                    <lb/>full maner: they are like the wild goose, but somewhat lesse. For they are bredde of the firre blocks, which are tossed along by the shore
+                    <lb/>in this maner: First vpon the blocks you shall see as it were a certaine gelly: then the reeds and other sea-weeds staying the logges, being
+                    <lb/>inclosed in shels, (for the better fashioning and safe preseruing of them) they hang by the billes, vntill in processe and continuance of
+                    <lb/>time they wax of a competent bignesse, and be couered with feathers, either they fall into the water, or by the benefit of their wings
+                    <lb/>they lift vp themselues aloft into the open aire. I my selfe haue many times and often seene with these same eies many very small bodies,
+                    <lb/>of these kind of birds hanging vpon on blocke on the sea coast, enclosed in shells and fully fashioned. These tread not as other fowles do, 
+                    <lb/>they ley no egges, they neuer sitte. And therefore in certaine places of <placeName ref="#ireland" rend="italic">Ireland</placeName> in Lent and vpon other fasting daies, it is lawfull to eat
+                    <lb/>these fowles, as if they were not flesh, nor come of flesh. There are also heere great store of a kind of fowle of a doubtfull shape, or dou-
+                    <lb/>blenature, which they call an <hi rend="italic">Aurifrise</hi>, lesse then an Eagle, but greater then a hawke, hauing vpon one foot sharp talants, clouen and
+                    <lb/>griping: the other whole footed, not made to cletch or carry anything, but only fit for swimming; a strange and admirable worke of
+                    <lb/>sporting nature. Heere are certein birds which they call Martinets, lesse then a blacke bird, cut tail'd like quails, but differing from them
+                    <lb/>in this that their bellies are white and their backs blacke. A strange thing it is to tell of these birds: that if they being dead shalbe kept
+                    <lb/><fw type="catch" style="text-align:right">in</fw>
+                    <lb/><fw type="pageNum" style="text-align:right">14</fw>
+                </ab>
+                
+                <pb facs="#f043"/>
+                <ab><!--Transcribed by: Margaret Hoar and Maggie Handren-->
+                    
+                    <lb/><title type="map"><lb/>Eryn.
+                        <lb/>HIBERNIAE.
+                        <lb/>BRITANNICAE.
+                        <lb/>INSVLÆ. NOVA.
+                        <lb/>DESCRRIPTIO.
+                        <lb/><placeName ref="#ireland">Irlandt</placeName>.</title> </ab>
+
+                <pb facs="#f044"/>
+                <ab>
+                    <lb/>--TEI Transcription for Seq.45 </ab>
+
+                <pb facs="#f045"/>
+                <ab><!--Transcribed by: Justin Outlow-->
+                    
+                    <lb/>The Isles of the AZORES.
+                    Some are of opinion, that these Isles fituate in the Alantick or Weft Ocean, are so named<lb/>
+                    by the Spaniards, from a kindle of of Hauks which they call <foreign xml:lang="es" style="font-style: italic;">Azor</foreign>. And in the plurall number<lb/>
+                    <foreign xml:lang="es" style="font-style: italic;">Acores. </foreign>One writes, but fondlie, that they are so called from the French word <foreign xml:lang="fr" style="font-style: italic;">Efforer, </foreign>which<lb/>
+                    signifieth to drie or wither. In Latin a man may call them <foreign xml:lang="la" style="font-style: italic;">Accipitrarias </foreign>, or the Isles of<lb/>
+                    Hauks, and in Greeke <foreign xml:lang="grc">ιεραχων νήοοι</foreign>. Our Netherlanders terme them <foreign xml:lang="nl" style="font-style: italic; font-weight: bold;">Deblaemsche eilanden,</foreign><lb/>
+                    that is, The flemish Islands, because they are thought first to haue beene difcouered by<lb/>
+                    certaine Flemish Marchants or <placeName style="font-style: italic;">Bruges</placeName>. At that time (they faid) they could find nothing<lb/>
+                    upon them but trees (especiallie great store of Cedars) and woods, and foules, or diuers<lb/>
+                    forts; and thither they fent inhabitants to possesse and manure the faid Isles. afterwards they submitted them<lb/>
+                    selues to the <foreign xml:lang="pt" style="font-style: italic;">Portugales</foreign>, under whofe gouernement they yet remaine <persName type="hist" style="font-style: italic;">Lewes Marmolius </persName>fol. <hi style="font-style: italic;">38. </hi>reports that they<lb/>
+                    were discouered about the yeare <date when="1455">1455</date>. Undoubtedly auncient writers knew them not: yet might they nane<lb/>
+                    them perhaps. For whether they specified them uner the name of <hi style="font-style: italic;">Cabiterides</hi>, I cannot be assured. The<lb/>
+                    Spanish fleets laden with <hi style="font-style: italic;">Indian</hi> commodities, doe vfually in their returne touch at thefe Isles, before they ariue<lb/>
+                    at <placeName style="font-style: italic;">Lisbone</placeName>, or <placeName style="font-style: italic;">Cales</placeName>. One strange thing haue I heard concerning the foile, or the heauenly influence, or (if I may<lb/>
+                    fo fay) the <hi style="font-style: italic;">Genius </hi>of thefe Isles : For failing from thefe parts of the world towards <placeName style="font-style: italic;">America</placeName>, to foone as you are<lb/>
+                    paft the faid Isles, you are freed from gnats, fleas, lice, and all kinde of noifome vermin, which beyond the<lb/>
+                    <placeName style="font-style: italic;">Acores</placeName> doe immediately die, and come to nothing. They are in number nine, and thus called by the Portu<lb/>
+                    gales. The Isles <hi style="font-style: italic;">of </hi><placeName style="font-style: italic;">S. Michale</placeName>, <placeName style="font-style: italic;">Tercera</placeName>, <placeName style="font-style: italic;">S. Georges</placeName> Isle, <placeName style="font-style: italic;">Pico</placeName>,<placeName style="font-style: italic;">Fayal</placeName>, <placeName style="font-style: italic;">Flores</placeName>, <placeName style="font-style: italic;">Cueruo</placeName>, and the Isle of S. <placeName style="font-style: italic;">Marie</placeName> : All which<lb/>
+                    we will particularly entreat of.</ab>
+                
+                <ab>
+                    <seg style="text-align: center;">TERCERA.</seg><lb/>
+                    THis Isle is called <placeName style="font-style: italic;">Tercera</placeName>, because it is the third in order as you faile from <placeName style="font-style: italic;">Spaine</placeName>. And from this one,<lb/>
+                    the common mariners confufedly call the whole nine by the name of <hi style="font-style: italic;">Terceras. </hi>It abounds with<lb/>
+                    corne and fruits,  neither is it deftute of wine. The Inhabitants are greatly inriched by their<lb/>
+                    <hi style="font-style: italic;">Madder, </hi>wherewith clothes are died red, In this Isle growes plenty of this commondity, especially<lb/>
+                    about the places commonly called <placeName style="font-style: italic;">Los Altares, </placeName>and <placeName style="font-style: italic;">Falladores. </placeName><placeName style="font-style: italic;">Angra </placeName>the head city is moft strongly<lb/>
+                    fortified with an impregnable rocke or bulwarke called <placeName style="font-style: italic;">Brazil. </placeName>This Isle also from the name of our blefled<lb/>
+                    Sauiour the Spaniards called <foreign xml:lang="es" style="font-style: italic;">Ifola del buen Iefu.</foreign></ab>
+                
+                <ab>
+                    <seg style="text-align: center;">PICO.</seg><lb/>
+                    THis Isle was so named from a mountaine therein rifing sharipe in forme of a round Pyramis or<lb/>
+                    Sugar-loade. For whatsouer is naturally of that shape is by the Portugals called <foreign xml:lang="pt" style="font-style: italic;">Pico</foreign>. This hill is<lb/>
+                    threemiles high : within it is hollow, and full of darcke causes. At the foote of this mountaine<lb/>
+                    Eastward, there is a spring of fresh water, which sometimes dischargeth fierie streames, and stones<lb/>
+                    burning hoat; and that with so great force and violence, that sends them packing as it were<lb/>
+                    with a current, by steepe and lower places, euen to the sea, whereas of the multitude of these stones is made a<lb/>
+                    promontory or headland commonly called <placeName style="font-style: italic;">Miftery. </placeName>It is distant from the said fountaine 12. miles. At this<lb/>
+                    prefent it stretcheth a mile and halfe further into the sea, in regard of the continual increafe of this heape of<lb/>
+                    stones. They are much deceiued which write that this Isle was so named from the bird called <foreign xml:lang="la" style="font-style: italic;">Picus Martius</foreign>, in<lb/>
+                    English the woodpecker.</ab>
+                
+                <ab>
+                    <seg style="text-align: center;">FAYAL.</seg><lb/>
+                    THis Isle is so named of the Beech-tree. For the Portuagls called the Beech <foreign xml:lang="pt" style="font-style: italic;">Faya</foreign> : and a place planted<lb/>
+                    with Beeches <placeName style="font-style: italic;">Fayal. </placeName>That heere are yet in this lSle certaine Families of the Flemish race which first<lb/>
+                    inhabited the same, namely such as you called <persName type="hist" style="font-style: italic;">Bruyn</persName>, <persName type="hist" style="font-style: italic;">Utrecht, </persName>&amp;c. I haue learned from a Portugale of<lb/>
+                    good creditte. <persName type="hist" style="font-style: italic;">Linschott </persName>also an eye-witnesse, in his journall published in Dutch, writeth that in this<lb/>
+                    very Isle there is a riuer called by the Portugales <foreign xml:lang="pt" style="font-style: italic;">Ribera des Fianmengos, </foreign>or the riuer of Flemings; and faith further<lb/>
+                    that all the Inhabitants of this Isle came originally out if <placeName>Flanders</placeName>, and that they doe as yet much fauour the<lb/>
+                    Flemish nation.</ab>
+                
+                <ab>
+                    Concerning the residue, namely <placeName style="font-style: italic;">Flores, </placeName>so called of abundance of Flowers : <placeName style="font-style: italic;">Cueruo, </placeName>of Crowes : <placeName style="font-style: italic;">Gracioca, </placeName>of plea<lb/>
+                    santnesse : or the Isles of S. <placeName style="font-style: italic;">George, </placeName>S. <placeName style="font-style: italic;">Marie, </placeName>and <placeName style="font-style: italic;">S.Michael, </placeName>so denominated of those faints (for it is usual with the<lb/>
+                    Spaniards to name places after the same Saints upon whose daies they finde them) I haue nothing yo adde: faue<lb/>
+                    that <persName type="hist" style="font-style: italic;">Theuet </persName>is mistaken , in that he falsly, and carelesly ascribes the fame mountaine unto <placeName style="font-style: italic;">S. Michaels</placeName> Isle, which<lb/>
+                    we haue truly and fully described in <placeName style="font-style: italic;">Pico.</placeName> Of these Isle somewhat you may read in the Historie of <persName type="hist" style="font-style: italic;">Ierome</persName><lb/>
+                    <persName type="hist" style="font-style: italic;">Conestagio, </persName>touching the Untion of the Kindome of <placeName style="font-style: italic;">Portugale </placeName>to of <placeName style="font-style: italic;">Castile. </placeName>And also in the <hi style="font-style: italic;">57. </hi>Chapter<lb/>
+                    of <persName type="hist" style="font-style: italic;">John Huigen van Linschoten </persName>his Eaft-Indian journall. </ab>
+
+                <pb facs="#f046"/>
+                <ab>
+                    <lb/>--TEI Transcription for Seq.47 </ab>
+
+                <pb facs="#f047"/>
+                <ab><!--Transcribed by: Rabeeah Nazni-->
+                    
+                    <lb/><placeName><seg type="decorInit">S</seg>paine</placeName> is resembled by <placeName rend="italic">Strabo</placeName> vnto an Ox-hide spred vpon the ground. It
+                    <lb/>is around in-uironed by the sea, saue only where it is diuided from <placeName rend="italic">France</placeName> by
+                    <lb/>the <placeName>Pyreney-mountaines</placeName>. On the East in hath the said <placeName rend="italic">Pyreney-mountaines</placeName> , which
+                    <lb/>from the Temples of <placeName rend="italic">Venus</placeName> , or the Promontory stretched foorth neere
+                    <lb/><placeName rend="italic">Illiberis</placeName> (now <placeName rend="italic">Colibre</placeName>) runneth along to the British Ocean ; and this is the
+                    <lb/>very narrowest part of <placeName rend="italic">spaine</placeName> ; insomuch (faith <placeName rend="italic">Vaseus</placeName>) that when I
+                    <lb/>trauelled thorow <placeName rend="italic">Biseay</placeName>, i remember that from the hill of <persName>S. Adrian</persName> , if my
+                    <lb/>fight deceiued me not, I saw bith seas, namely the Ocean neere at hand : and as
+                    <lb/>farre off as I could diserne, the foame-white waues of the <placeName>Mediterran</placeName> sea. North
+                    <lb/>it is bounded by the <placeName>Biscain</placeName> sea; West,by the Western sea ; and South, by the
+                    <lb/>Streight of <placeName rend="italic">Gibraltar</placeName>, and part of the Mediterran sea.</ab><ab><placeName rend="italic">Spaine</placeName> is diuided
+                        <lb/>into three Prouinces ; <placeName rend="italic">Betica, Lusitania, Tarraconensis</placeName>. <placeName rend="italic">Betica</placeName> on the North
+                        <lb/>is inclosed with river of <placeName rend="italic">Anas</placeName>, now called <placeName rend="italic">Guadiana</placeName> ; West, with that part
+                        <lb/>of the <placeName rend="italic">Atlantick Ocean</placeName>, which is betweene the mouth of <placeName rend="italic">Guadiana</placeName>, and the
+                        <lb/>Streight of <placeName rend="italic">Gibraltar</placeName> ; South, with part of the <placeName rend="italic">Meditarran sea</placeName> called of olde
+                        <lb/><placeName rend="italic">Mare Balearicion</placeName>, extending from the Streight last mentioned,to the Promontory
+                        <lb/>of <placeName rend="italic">Charidomus</placeName>,now called <placeName rend="italic">Cabo de Gata</placeName> ; and Eastward it is bounded by an
+                        <lb/>imaginary line, drawen from the said Promontory by the towns of <placeName rend="italic">Castulo</placeName> to the
+                        <lb/>riuer <placeName rend="italic">Guadivia</placeName>. It is called <placeName rend="italic">Betica</placeName> of the famous river <placeName rend="italic">Batis</placeName> which cuts
+                        <lb/>the whole Prouince in <placeName rend="italic">Twaine</placeName>. This riuer springing out of the wood or forest
+                        <lb/>anciently called <placeName rend="italic">Saltus Tygensis</placeName>,runners into the <placeName rend="italic">Atlantick-ocean</placeName>,and is at
+                        <lb/>this day called by an Arabian name, <foreign xml:lang="ar">Guadalqiabir</foreign>,that is to say, The great
+                        <lb/>riuer. This prouince of later times,of the <persName>Vandal</persName> inhabitants,was called
+                        <lb/><placeName rend="italic">Vandalicia</placeName>,&amp; at this present by the same word corrupted, <placeName rend="italic">Andaluzia</placeName>.
+                        <lb/><placeName rend="italic">Lusitania</placeName> confineth North vpon the riuer <placeName rend="italic">Duero</placeName>,from the very mouth
+                        <lb/>thereof,to the bridge ouer against <placeName rend="italic">Simancas</placeName>; West it bordereth vpon that part
+                        <lb/>of the <placeName rend="italic">Atlantick-ocean</placeName> which ebs and flowes betweene the outlets against <placeName rend="italic">Duero</placeName>
+                        <lb/>and <placeName rend="italic">Guadiana</placeName> ; South, vpon <placeName rend="italic">Andaluzia</placeName> ; and east it fronteth Hispania
+                        <lb/><placeName rend="italic">Tarracanensis</placeName>,now called <persName>Castilia</persName>,&amp; e.euen from the ancient <placeName rend="italic">Oretania</placeName> to
+                        <lb/>the forefaid bridge ouer against <placeName rend="italic">Simancas</placeName>. <placeName rend="italic">Lusitania</placeName> was thus named from
+                        <lb/><placeName rend="italic">Lusus</placeName>, <placeName rend="italic">Lusitania</placeName> ; and sometimes againe of <placeName rend="italic">Lysa</placeName>,one of <persName>Bacchus</persName> his
+                        <lb/>companions : whereupon it is sometimes called of <placeName rend="italic">Lusus</placeName>,<placeName rend="italic">Lusitania</placeName> ; and
+                        <lb/>sometimes againe of <placeName rend="italic">Lysa</placeName>,<placeName rend="italic">Lysitania</placeName>. The residue of <placeName rend="italic">Spaine</placeName> pertained to the
+                        <lb/>prouince called <placeName rend="italic">Tarraconensis</placeName>,of the city <persName>Tarracons</persName> which is the head of all
+                        <lb/>that prouince ; a city <placeName rend="italic">(faith Strabo)</placeName> most notably fit for princes in their
+                        <lb/>trauels to retire themseluse : and here the Emperors kept their chiefe
+                        <lb/>iurisdiction. This prouince container the kingdome of <placeName rend="italic">Miarcia</placeName>, &amp; likewise
+                        <lb/><placeName rend="italic">Valencia</placeName>,and <placeName rend="italic">Arragon</placeName>, with <placeName rend="itlaic">Catalonia</placeName>,also <placeName rend="italic">Castilia Vieja</placeName>,the kingdome of
+                        <lb/><placeName rend="italic">Nauarre</placeName>, part of <placeName rend="italic">Portugale</placeName> between the riders<placeName rend="italic">Duero</placeName>,and <persName>Minbo</persName>,the
+                        <lb/>kingdome of <placeName rend="italic">Gallicia,Asturia</placeName>,and all <placeName>Biscay</placeName>. <persName>Hitherto Vasues</persName> in his
+                        <lb/>chronicle of <placeName rend="italic">Spaine</placeName>, who intreateth of this argument more at large. Read also
+                        <lb/><persName>Marineus Siculus, Marius Artius, Damianus a Göes,Francis Tarassa</persName>, the bishop
+                        <lb/>of <placeName rend="italic">Gersondo, Annius Viterbiensis</placeName> ; and in Spanish <persName>Florian del campo</persName>, and
+                        <lb/>after him <persName>Ambrosio Morles</persName> : with all those other Writers of <placeName rend="italic">Spaine</placeName> that
+                        <lb/><placeName rend="italic">Vasues</placeName> in the fourth chapter of his Chronicle doth recite. <persName>Stephan Garibayo</persName>
+                        <lb/>in his Chronicle of <placeName>Spaine</placeName>,diuided into twenty books,describes the kingdome of
+                        <lb/><placeName rend="italic">Nauarre</placeName>. <persName>Iabn Mariana</persName> likewise not long since published a volume concerning
+                        <lb/>Spanish matters. Among the ancient Writers you must peruse Caser, Strabo, and
+                        <lb/>the rest,which Claidianus de Maude Serene. Vnto these you may adde the first
+                        <lb/>booke of <persName>Laonicus</persName>. There is extant also a little Trauellers Breuiate written
+                        <lb/>in Spanish by <persName>Alonçn de Meneses</persName> , containing almost a the ordinaries voyages
+                        <lb/>in <placeName rend="italic">Spaine</placeName>, wherein also are noted the distances of places.
+                        <lb/><!--Transcribed by: Kai'ri Eason-->Three memorable things (as writeth <persName><hi rend="italic">Nauagiorus</hi></persName>) are prouerbially spoken of <placeName><hi rend="italic">Spaine</hi></placeName> : the first, A bridge, ouer
+                        <lb/>which the water runneth (whereas it runnes vnder all other bridges) namely the water-conduct at 
+                        <placeName><hi rend="italic">Segonia</hi></placeName> : the
+                        <lb/>second, a city compassed with fire, that is to say, <placeName><hi rend="italic">Madrid</hi></placeName> , because the town-walles are of flint : and the third, a
+                        <lb/>bridge,whereon are daily fed ten thousand head of cattle ; whereby is signified the riuer <placeName><hi rend="italic">Guadiana</hi></placeName>, which hiding
+                        <lb/>it selte vnder ground for the for the space of seuen miles,doth then breake forth againe.Albeit this last is a thing sprung
+                        <lb/>rather out of the peoples vulgar opinion, than out of truth ; as <persName><hi rend="italic">Don George of Austria</hi></persName> Gouernour of <placeName><hi rend="italic">Harlebeck</hi></placeName>, an 
+                        <lb/>eye-witnesse most worthy of credit, hath informed me, being a man conuersant in all kinde of history , and a 
+                        <lb/>wonderfull searcher and admirer of natural Philosophie.
+                        <ab><lb/>The islands belonging vnto <placeName><hi rend="italic">Spaine</hi></placeName>, whereof ancient writters haue made mention,at the Celtick promontory, or
+                            <lb/>Cape Finister, are the <placeName><hi rend="italic">Cassiterides</hi></placeName>, which at this present are not to be found in the ocean. Also <placeName><hi rend="italic">Insude Deorun</hi></placeName>, other-
+                            <lb/>wise called <placeName><hi rend="italic">Cice</hi></placeName>, and of late times <placeName><hi rend="italic">Islas de Bayona</hi></placeName> : <placeName><hi rend="italic">Londebris</hi></placeName> named also <placeName><hi rend="italic">Erythia</hi></placeName> and now the <placeName><hi rend="italic">Burlings</hi></placeName> : <placeName><hi rend="italic">Gades</hi></placeName> in olde
+                            <lb/>time dedicated to <persName><hi rend="italic">Hercules</hi></persName> , now commonly called <persName><hi rend="italic">Cales</hi></persName>.All these are in the Ocean. In the Mediterran sea you
+                            <lb/>haue <persName><hi rend="italic">Ophiusa</hi></persName> now called <persName><hi rend="italic">Formentera</hi></persName>. As likewise the two <hi rend="italic">Gymneste</hi>, or <hi rend="italic">Baleares</hi>, at this present called by distinct
+                            <lb/>names,the one <placeName><hi rend="italic">Maiorca</hi></placeName>, the other <placeName><hi rend="italic">Munorca</hi></placeName>. The coast of <placeName><hi rend="italic">Munorca</hi></placeName> is beset round about with huge mountaines:
+                            <lb/>but at the entrance of the hauen the roots of these mountaines are leuelled into a plaine, till they meet, at so nar-
+                            <lb/>row a distance,on the other side of the shore,that no ships can enter the harbor, but with a gentle gale of wind. 
+                            <lb/>The hauen is named <placeName><hi rend="italic">Mabon</hi></placeName>,being a most beautifull,and commodious place ; for it strectcheth almost foure miles
+                            <lb/>in length, with many inlets, all which serue for the harboring of ships. From hence ariseth a perpetuall ridge of
+                            <lb/>mountaines,on which the inhabitants cut downe greate plently of wood. At the vtmost part thereof on the moun-
+                            <lb/>taines-tops is built a city. Contrariwise the greater Island hath a plaine shore, and most high and barren moun-
+                            <lb/>taines in the middest. A city there is of one and the selfe name with the Island, very large and fairly built. They
+                            <lb/>vse the lawes of the Castilians, and do much resemble them both in language and maners. This deseription of
+                            <lb/>the isles <placeName><hi rend="italic">Maiorca &amp; Munorca</hi></placeName> we haue borrowed out of <persName><hi rend="italic">N.V illagagnon</hi></persName> his discourse of expedition to <persName><hi rend="italic">Alger</hi></persName>. Who
+                            <lb/>desires to know more of these isles,and of inhabitants disposition, may reade <persName><hi rend="italic">Bernardut Gamez</hi></persName> his fixt and fe-
+                            <lb/>uenth books of the life <persName><hi rend="italic">Lanes T.</hi></persName> King of <placeName><hi rend="italic">Arragon.</hi></placeName> That <persName><hi rend="italic">Philip</hi></persName> King of <placeName><hi rend="italic">Spaine</hi></placeName> possesseth the greatest Empire in
+                            <lb/>the world,since the worlds beginning,we have proued in our Theatre printed in high Dutch.</ab>
+                        <lb/><fw type="pageNum" style="text-align: right">16</fw></ab>
+
+                <pb facs="#f048"/>
+                <ab>
+                    <lb/>--TEI Transcription for Seq.49 </ab>
+
+                <pb facs="#f049"/>
+                <ab>
+                    <lb/>--TEI Transcription for Seq.50</ab>
+
+                <pb facs="#f050"/>
+                <ab>
+                    <lb/>--TEI Transcription for Seq.51 </ab>
+                
+                <pb facs="#f051"/>
+                <ab>
+                    <lb/>--TEI Transcription for Seq.52 </ab>
+                
+                <pb facs="#f052"/>
+                <ab>
+                    <lb/>--TEI Transcription for Seq.53 </ab>
+                
+                <pb facs="#f053"/>
+                <ab>
+                    <lb/>--TEI Transcription for Seq.54 </ab>
   </div></body>
       </text>
 
