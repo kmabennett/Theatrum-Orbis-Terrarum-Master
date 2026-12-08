@@ -1,6 +1,49 @@
 <text xmlns="http://www.tei-c.org/ns/1.0" xml:id="TEI"><body><div><pb facs="#f036"/>
-<ab>
-<lb/>--TEI Transcription for Seq.37
-</ab>
+                <ab><!--Transcribed by Emily Munter -->
+                    
+                    <lb/><ab><title type="text">OF SCOTLAND.</title></ab>
+                    
+                    <ab><lb/><placeName><seg style="decorInit">S</seg>COTLAND</placeName>, the North part <placeName><hi rend="italic">Brittaine</hi></placeName>, anciently called <placeName><hi rend="italic">Albaine</hi></placeName>, and is of the first inhabitants, (which
+                        <lb/>they call the wilde Scots, and dwell more in within the land, retaining yet the old language,) at this day cal-
+                        <lb/>led <placeName><hi rend="italic">Albaine</hi></placeName>, was formerly called of the Romanes, <placeName><hi rend="italic">Britannia</hi></placeName> minor and secunda, as <persName><hi rend="italic">Lhoyd</hi></persName>doth gather out of
+                        <lb/><persName><foreign xml:lang="la"><hi rend="italic">Sextus Rufus</hi></foreign></persName>. This country is divided into 2. parts, by the rough &amp; craggy mount <placeName><hi rend="itlalic">Grampius</hi></placeName>, (now <placeName><hi rend="italic">Grantz-
+                                <lb/>heen</hi></placeName>) whereof <persName><hi rend="italic">Tacitus</hi></persName> maketh mention. For it beginning at the German ocean, neere the mouth of the ri-
+                        <lb/>ner <placeName><hi rend="italic">Dee</hi></placeName>, coasting along by <placeName><hi rend="italic">Aberden</hi></placeName>, through the middest of the country toward the Irish-sea, staieth at the
+                        <lb/>lake <placeName><hi rend="italic">Loumond</hi></placeName>. This Mountaine was sometime the bound of the kingdome of the Pikes and Scottes. </ab>
+                    
+                    <ab><lb/><placeName><hi rend="italic">Scotland</hi></placeName> is fuller of mountaines and more barren then <placeName><hi rend="italic">England</hi></placeName>: Yet euery where it hath many commo- 
+                        <lb/>dious ports and hauens. For so is this country embraced of the armes of the sea, that there is no house in it,
+                        <lb/>as <persName><hi rend="italic">John Maior</hi></persName> affirmeth, which is aboue twentie leagues distant from the dalt water. In the vallies are Lakes,
+                        <lb/>meeres, pooles, riuers and fountaines well stored with sundrie sorts of fish. In the mountaines are champion plaines, yeelding great 
+                        <lb/>store of pasture for cattell, and woods abounding with plenty of Deere. By the meanes of which commondities it hath been so maintai-
+                        <lb/>ned, that hitherto it might neuer be wholly conquered : For in any eminent danger they presentlie flie to the woods and bogges, for
+                        <lb/>fuccour and refuge, where they haue of venison and fish suifficient store for prouifion of viktuall. </ab>
+                    
+                    <ab><lb/><placeName><hi rend="italic">Scotland</hi></placeName> hath many wonders, whereof some we haue heere set downe out of <persName><hi rend="italic">Hector Boethus</hi></persName>. In <placeName><hi rend="italic">Galloway</hi></placeName> faith he, is a lake called 
+                        <lb/><placeName><hi rend="italic">Myrtoun</hi></placeName>, part of whofewater in the winter freezeth as other waters do, the other part was neuer knowne to haue beene frozen in the
+                        <lb/>greatest frosts thar euer were. In the country of <placeName><hi rend="italic">Carict</hi></placeName> there are very great and large Oxen, whose flesh is verie tender and of a pleasant
+                        <lb/>and delicat tast: Besidesthat, the fatteueuer waxeth hard, but is always thinne in the manner of liquid oile. The Sea that washeth the coast of this prouince, is very rich of oisters, herrings, congers, cockels, and other such like fishes. In the prouince of <placeName><hi rend="italic">Coyl</hi></placeName> about ten
+                        <lb/>miles from the town <placeName><hi rend="italic">Aer</hi></placeName>, is a Stone, hardly twelue foot high, of 33. cubites thick, called of the inhabitants, The deafe stone: For al-
+                        <lb/>though you shall make neuer so great a noise, nay if one shall shoote off a peece of ordinance on the one side, it shall hardly beheard on
+                        <lb/>the other side, except one bee a good way off from it, for they the found may easily be percieued. In <placeName><hi rend="italic">Lennox</hi></placeName>, which <persName><hi rend="italic">Ptomeley</hi></persName> calleth
+                        <lb/><placeName><hi rend="italic">Lelgouia</hi></placeName>, (<placeName><hi rend="italic">Lelonnona</hi></placeName>, as I conceiue out of <persName ref="#Ptolemey"><hi rend="italic">Ptolemey</hi></persName>, but I thinke our authour meant <placeName><hi rend="italic">Selgouil</hi></placeName>, which is farre from this place) there is
+                        <lb/>a very great lake, which they call <placeName><hi rend="italic">Loumond</hi></placeName>, about twenty foure miles long, and eight miles broad; It conteineth thirtie Ilands, where-
+                        <lb/>of diuers have villages well inhabited, with Churches and Chappels dedicated to the service of Almighty <persName type="fic">God</persName>. In this three things
+                        <lb/>are especially worth the obseruation. For the fishes there, most wholesome and good, haue no finnes. The water oft times, when the 
+                        <lb/>winds are most calme and still, is so boisterous and rough, that it affraieth the best experienced watermen from putting forth to crosse
+                        <lb/>the same: For the wind being alaied the boates are taken in their middle-course, and are tossed with such danger, that except some com-
+                        <lb/>modious hauen shall fortune to be neere hand, many times they are ouerturned and crast away. Lastly, there is an iland in it, very good
+                        <lb/>pasture for the feeding of cattell, which swimmeth and moueth euery way as the winds driue. It is credibly reported, that there is a
+                        <lb/>stone which growth in <placeName><hi rend="italic">Argadia</hi></placeName> (<placeName><hi rend="italic">Argathalia</hi></placeName> or <placeName><hi rend="italic">Argile</hi></placeName>) which if it be couered but a while with straw and flax, it will set it on fire. At
+                        <lb/><placeName><hi rend="italic">Slanis</hi></placeName>, and castle in <placeName><hi rend="italic">Buquham</hi></placeName>, there is a cause of a strange nature. For the water that droppeth into it continuance of time is turned into
+                        <lb/>a very white stone; and if within a certaine number of years they should not be taken out, it would haue been long since filled vp with
+                        <lb/>them. In this prouince there is no ratte euer seene; and if so be any should be brought in thither, it will not by any meanes liue there.
+                        <lb/>In the country of <placeName><hi rend="italic">Fife</hi></placeName> great store of a kind of blacke stone is digged out of the earth, (we call it sea-coale) a most excellent kind of fuell. 
+                        <lb/>At the mouth of the riuer <placeName><hi rend="italic">Forth</hi></placeName>, in the maine sea there is a very high rocke, out of whose toppe a spring of fresh water, (a great miracle
+                        <lb/>of nature) doth runne abundantlie. About two miles distant from <placeName><hi rend="italic">Edenburgh</hi></placeName>, is a spring, vpon the toppe of whose water, droppes of oile,
+                        <lb/>do continually swimme, in such sort, that if you take none from off it, there will be neuer the more: and if you take ought from thence, 
+                        <lb/>there will be neuer the lesse. This oile is good against the roughnesse of the skinne. Thus farre of the strange things of this Relame. 
+                        <lb/><placeName><hi rend="italic">Scotland</hi></placeName> in the countrie of <placeName><hi rend="italic">Drisdaile</hi></placeName> hath a mine of Gold, in the which also is found that which they commonly call Lazure. It hath al-
+                        <lb/>so mines borth of Iron and Lead. </ab> </ab>
 
-</div></body></text>
+                </div></body></text>

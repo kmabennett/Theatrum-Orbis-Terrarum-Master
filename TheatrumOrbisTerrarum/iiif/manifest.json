@@ -4645,7 +4645,40 @@
 					"(seq. 51)"
 				]
 			},
-			"annotations": []
+			"annotations": [
+				{
+					"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f050/annotationPage/1",
+					"type": "AnnotationPage",
+					"items": [
+						{
+							"@context": "https://www.w3.org/ns/anno.jsonld",
+							"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f050/annotationPage/1/annotation/0",
+							"type": "Annotation",
+							"motivation": "supplementing",
+							"body": {
+								"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/tei/TEI/f050.xml",
+								"format": "text/xml",
+								"type": "TextPartial",
+								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
+							},
+							"target": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f050"
+						},
+						{
+							"@context": "https://www.w3.org/ns/anno.jsonld",
+							"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f050/annotationPage/1/annotation/1",
+							"type": "Annotation",
+							"motivation": "supplementing",
+							"body": {
+								"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/html/TEI/f050.html",
+								"format": "text/html",
+								"type": "TextPartial",
+								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
+							},
+							"target": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f050"
+						}
+					]
+				}
+			]
 		},
 		{
 			"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f051",
@@ -4686,7 +4719,40 @@
 					"(seq. 52)"
 				]
 			},
-			"annotations": []
+			"annotations": [
+				{
+					"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f051/annotationPage/1",
+					"type": "AnnotationPage",
+					"items": [
+						{
+							"@context": "https://www.w3.org/ns/anno.jsonld",
+							"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f051/annotationPage/1/annotation/0",
+							"type": "Annotation",
+							"motivation": "supplementing",
+							"body": {
+								"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/tei/TEI/f051.xml",
+								"format": "text/xml",
+								"type": "TextPartial",
+								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
+							},
+							"target": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f051"
+						},
+						{
+							"@context": "https://www.w3.org/ns/anno.jsonld",
+							"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f051/annotationPage/1/annotation/1",
+							"type": "Annotation",
+							"motivation": "supplementing",
+							"body": {
+								"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/html/TEI/f051.html",
+								"format": "text/html",
+								"type": "TextPartial",
+								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
+							},
+							"target": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f051"
+						}
+					]
+				}
+			]
 		},
 		{
 			"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f052",
@@ -4727,7 +4793,40 @@
 					"(seq. 53)"
 				]
 			},
-			"annotations": []
+			"annotations": [
+				{
+					"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f052/annotationPage/1",
+					"type": "AnnotationPage",
+					"items": [
+						{
+							"@context": "https://www.w3.org/ns/anno.jsonld",
+							"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f052/annotationPage/1/annotation/0",
+							"type": "Annotation",
+							"motivation": "supplementing",
+							"body": {
+								"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/tei/TEI/f052.xml",
+								"format": "text/xml",
+								"type": "TextPartial",
+								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
+							},
+							"target": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f052"
+						},
+						{
+							"@context": "https://www.w3.org/ns/anno.jsonld",
+							"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f052/annotationPage/1/annotation/1",
+							"type": "Annotation",
+							"motivation": "supplementing",
+							"body": {
+								"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/html/TEI/f052.html",
+								"format": "text/html",
+								"type": "TextPartial",
+								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
+							},
+							"target": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f052"
+						}
+					]
+				}
+			]
 		},
 		{
 			"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f053",
@@ -4768,7 +4867,40 @@
 					"(seq. 54)"
 				]
 			},
-			"annotations": []
+			"annotations": [
+				{
+					"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f053/annotationPage/1",
+					"type": "AnnotationPage",
+					"items": [
+						{
+							"@context": "https://www.w3.org/ns/anno.jsonld",
+							"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f053/annotationPage/1/annotation/0",
+							"type": "Annotation",
+							"motivation": "supplementing",
+							"body": {
+								"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/tei/TEI/f053.xml",
+								"format": "text/xml",
+								"type": "TextPartial",
+								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
+							},
+							"target": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f053"
+						},
+						{
+							"@context": "https://www.w3.org/ns/anno.jsonld",
+							"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f053/annotationPage/1/annotation/1",
+							"type": "Annotation",
+							"motivation": "supplementing",
+							"body": {
+								"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/html/TEI/f053.html",
+								"format": "text/html",
+								"type": "TextPartial",
+								"profile": "https://github.com/cu-mkp/editioncrafter-project/text-partial-resource.md"
+							},
+							"target": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f053"
+						}
+					]
+				}
+			]
 		},
 		{
 			"id": "https://kmabennett.github.io/Theatrum-Orbis-Terrarum-Master//TheatrumOrbisTerrarum/iiif/canvas/f054",
